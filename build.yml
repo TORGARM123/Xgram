@@ -1,3 +1,6 @@
+      - name: Rename app
+        run: |
+          sed -i 's|<string name="AppName">[^<]*</string>|<string name="AppName">VOID GRAM</string>|' TMessagesProj/src/main/res/values/strings.xml
 name: Build APK
 
 on:
